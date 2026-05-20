@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #1a2c26;
+  --color-brand-gold: #c5a059;
+}
+
+@layer base {
+  body { @apply bg-brand-green text-white font-sans antialiased; }
+  #root { @apply min-h-screen flex flex-col; }
+}
